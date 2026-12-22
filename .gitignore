@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.env
+external/
+data/raw/
+results/
+*.safetensors

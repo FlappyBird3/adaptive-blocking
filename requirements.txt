@@ -1,0 +1,12 @@
+torch
+transformers
+peft
+trl
+datasets
+accelerate
+pyyaml
+pandas
+matplotlib
+openai
+python-dotenv
+easy-dataset-share
